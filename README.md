@@ -1,2 +1,2 @@
-# cnn_image_classification
+# CNN Image Classification
 Medical Image Classification with CNNs
